@@ -1,3 +1,27 @@
+<<<<<<< HEAD
+# Oasis Infobyte (OIBSIP) — Data Analytics · Level 1 · Task 1 EDA on Retail Sales Data
+
+## Intern & Submission Details
+ Intern Name : Shahin Begum M
+ Track Data Analytics
+ Task Level 1 — Task 1 EDA on Retail Sales Data
+ Repository Path :`OIBSIPDataAnalytics-L1-RetailSalesEDA`
+
+## Objective
+Perform a thorough Exploratory Data Analysis (EDA) on retail sales data to uncover time-series trends, top-performing departments, store-type patterns, variable correlations, and actionable business insights.
+
+## Tech Stack
+ Python (`pandas`, `matplotlib`, `seaborn`)
+ Jupyter Notebook
+
+## Folder Structure
+```text
+OIBSIPDataAnalytics-L1-RetailSalesEDA
+├── Retail_Sales_EDA.ipynb   # Full EDA notebook with charts & observations
+├── README.md                # Project documentation
+
+
+=======
 # Oasis Infobyte (OIBSIP) — Data Analytics · Level 1 · Task 3: Cleaning Data
 
 ## Intern & Submission Details
@@ -36,3 +60,4 @@ Metric			Before Cleaning		After Cleaning
 Total Rows		282451			282451		
 Total Null Cells	954922			0
 Duplicate Rows		0			0
+>>>>>>> 8b0d2ed879443d1b9d5e418309b0fed5cf8274e6

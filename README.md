@@ -19,7 +19,8 @@ Perform a thorough Exploratory Data Analysis (EDA) on retail sales data to uncov
 OIBSIPDataAnalytics-L1-RetailSalesEDA
 ├── Retail_Sales_EDA.ipynb   # Full EDA notebook with charts & observations
 ├── README.md                # Project documentation
-└── (dataset CSV  screenshots if included)
+
+
 =======
 # Oasis Infobyte (OIBSIP) — Data Analytics · Level 1 · Task 3: Cleaning Data
 
